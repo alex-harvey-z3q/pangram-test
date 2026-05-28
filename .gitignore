@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Downloaded and generated experiment data
+data/sources/
+data/processed/
+data/runs/
+results/
+
+# Local editor and OS noise
+.DS_Store
+.idea/
+.vscode/

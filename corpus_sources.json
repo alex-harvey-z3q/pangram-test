@@ -1,0 +1,92 @@
+[
+  {
+    "id": "austen-pride-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": 1813,
+    "genre": "novel",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt"
+  },
+  {
+    "id": "dickens-tale-two-cities",
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "year": 1859,
+    "genre": "novel",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/98/pg98.txt"
+  },
+  {
+    "id": "shelley-frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Wollstonecraft Shelley",
+    "year": 1818,
+    "genre": "novel",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt"
+  },
+  {
+    "id": "melville-moby-dick",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "year": 1851,
+    "genre": "novel",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt"
+  },
+  {
+    "id": "douglass-narrative",
+    "title": "Narrative of the Life of Frederick Douglass",
+    "author": "Frederick Douglass",
+    "year": 1845,
+    "genre": "memoir",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/23/pg23.txt"
+  },
+  {
+    "id": "darwin-origin",
+    "title": "On the Origin of Species",
+    "author": "Charles Darwin",
+    "year": 1859,
+    "genre": "science",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt"
+  },
+  {
+    "id": "thoreau-walden",
+    "title": "Walden",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "genre": "essay",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/205/pg205.txt"
+  },
+  {
+    "id": "plato-republic",
+    "title": "The Republic",
+    "author": "Plato, translated by Benjamin Jowett",
+    "year": -375,
+    "genre": "philosophy",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/1497/pg1497.txt"
+  },
+  {
+    "id": "sun-tzu-art-war",
+    "title": "The Art of War",
+    "author": "Sun Tzu, translated by Lionel Giles",
+    "year": -500,
+    "genre": "strategy",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/132/pg132.txt"
+  },
+  {
+    "id": "federalist-papers",
+    "title": "The Federalist Papers",
+    "author": "Alexander Hamilton, John Jay, and James Madison",
+    "year": 1788,
+    "genre": "political",
+    "source": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/18/pg18.txt"
+  }
+]
